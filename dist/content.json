@@ -1,0 +1,798 @@
+{
+  "data": {
+    "species": [
+      {
+        "id": "pet_yinglingdehuanshi",
+        "num": 2561,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 200,
+          "atk": 160,
+          "def": 180,
+          "spa": 165,
+          "spd": 180,
+          "spe": 160
+        },
+        "heightRange": [
+          123,
+          128
+        ],
+        "weightRange": [
+          53,
+          58
+        ],
+        "genderRatio": null,
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "expedition-phantom",
+              "kind": "mark",
+              "id": "mark_ability_yingchu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "expedition-phantom",
+              "kind": "mark",
+              "id": "mark_emblem_miying"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_anyingbianta"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_anyingqixi"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_liuzhu"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_gouhunlueduo"
+              }
+            },
+            "level": 15,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_yunluo"
+              }
+            },
+            "level": 20,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_jingxianghongmo"
+              }
+            },
+            "level": 25,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_anyingzhuizong"
+              }
+            },
+            "level": 30,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_xiezonghuyou"
+              }
+            },
+            "level": 35,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_enian"
+              }
+            },
+            "level": 40,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_heianhunpo"
+              }
+            },
+            "level": 45,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_anyingcichang"
+              }
+            },
+            "level": 50,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_anyingcaijue"
+              }
+            },
+            "level": 55,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_anyingzhimao"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_shenanqixing"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_juewanglongzhao"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_shenjingshuaijie"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "skill",
+                "id": "skill_shenying"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "id": "skill_anyingbianta",
+        "category": "Physical",
+        "element": "Shadow",
+        "power": 60,
+        "rage": 5,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage_20_percent"
+        ]
+      },
+      {
+        "id": "skill_anyingcaijue",
+        "category": "Physical",
+        "element": "Shadow",
+        "power": 120,
+        "rage": 35,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "boost-if-over-240",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "boost-if-over-240"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyingcichang",
+        "category": "Physical",
+        "element": "Shadow",
+        "power": 100,
+        "rage": 35,
+        "accuracy": 95,
+        "priority": 1,
+        "behaviors": [
+          {
+            "useId": "exhaust-per-hook",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "exhaust-per-hook"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyingqixi",
+        "category": "Special",
+        "element": "Shadow",
+        "power": 60,
+        "rage": 10,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "hook-on-fear",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "hook-on-fear"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyingzhimao",
+        "category": "Climax",
+        "element": "Shadow",
+        "power": 175,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "lost-hp-bonus-hook-drain",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "lost-hp-bonus-hook-drain"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyingzhuizong",
+        "category": "Physical",
+        "element": "Shadow",
+        "power": 75,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "trap-next-entry-per-hook",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "trap-next-entry-per-hook"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_enian",
+        "sureHit": true,
+        "category": "Status",
+        "element": "Shadow",
+        "power": 0,
+        "rage": 25,
+        "accuracy": 100,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "pay-half-lower-all",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "pay-half-lower-all"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_gouhunlueduo",
+        "category": "Special",
+        "element": "Shadow",
+        "power": 70,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-3-to-5-hooks",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "gain-3-to-5-hooks"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_heianhunpo",
+        "category": "Physical",
+        "element": "Shadow",
+        "power": 80,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-hooks-per-knockout",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "gain-hooks-per-knockout"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jingxianghongmo",
+        "sureHit": true,
+        "category": "Status",
+        "element": "Shadow",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "steal-mirrored-boosts-per-hook",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "steal-mirrored-boosts-per-hook"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_juewanglongzhao",
+        "category": "Physical",
+        "element": "Shadow",
+        "power": 120,
+        "rage": 35,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "clear-boosts-and-inflict-despair",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "clear-boosts-and-inflict-despair"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_liuzhu",
+        "category": "Status",
+        "element": "Shadow",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ]
+      },
+      {
+        "id": "skill_shenanqixing",
+        "category": "Special",
+        "element": "Shadow",
+        "power": 30,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "strike-per-hook",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "strike-per-hook"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenjingshuaijie",
+        "category": "Status",
+        "element": "Shadow",
+        "power": 0,
+        "rage": 30,
+        "accuracy": 100,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "weaken-per-hook-pair",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "weaken-per-hook-pair"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shenying",
+        "category": "Climax",
+        "element": "Shadow",
+        "power": 200,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "minimum-200-direct-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "minimum-200-direct-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xiezonghuyou",
+        "sureHit": true,
+        "category": "Status",
+        "element": "Shadow",
+        "power": 0,
+        "rage": 35,
+        "accuracy": 100,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "despair-per-hook",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "despair-per-hook"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yunluo",
+        "category": "Physical",
+        "element": "Shadow",
+        "power": 70,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "weight-bonus-hooks-per-100",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "weight-bonus-hooks-per-100"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "marks": [
+      {
+        "id": "mark_ability_yingchu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "effect": [
+          "effect_mark_immune_status",
+          "effect_mark_immune_exceptional"
+        ],
+        "behaviors": [
+          {
+            "useId": "gain-hook-when-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "gain-hook-when-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_anyingzhuizong",
+        "config": {
+          "persistent": true,
+          "maxStacks": 16,
+          "stackable": true,
+          "stackStrategy": "replace",
+          "keepOnSwitchOut": true
+        },
+        "tags": [],
+        "effect": [],
+        "behaviors": [
+          {
+            "useId": "deal-50-per-hook-on-entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "deal-50-per-hook-on-entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_dark_guard",
+        "config": {
+          "persistent": true
+        },
+        "tags": [],
+        "effect": [],
+        "behaviors": [
+          {
+            "useId": "raise-defenses-15-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "raise-defenses-15-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_miying",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "effect": [],
+        "behaviors": [
+          {
+            "useId": "grant-darkness-on-entry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "grant-darkness-on-entry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_jianlingyu",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true,
+          "stackable": true,
+          "stackStrategy": "refresh"
+        },
+        "tags": [],
+        "effect": [],
+        "behaviors": [
+          {
+            "useId": "boost-evasion-defenses-below-half",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "boost-evasion-defenses-below-half"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_juewang",
+        "config": {
+          "persistent": false,
+          "duration": 4,
+          "stackable": true,
+          "stackStrategy": "refresh"
+        },
+        "tags": [],
+        "effect": [],
+        "behaviors": [
+          {
+            "useId": "invert-boosts-and-prevent-healing",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "invert-boosts-and-prevent-healing"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_yinggou",
+        "config": {
+          "persistent": true,
+          "stackable": true,
+          "maxStacks": 16,
+          "stackStrategy": "stack",
+          "keepOnSwitchOut": true
+        },
+        "tags": [],
+        "effect": [],
+        "behaviors": [
+          {
+            "useId": "attack-and-guard-per-hook",
+            "definitionId": {
+              "$ref": {
+                "projectId": "expedition-phantom",
+                "kind": "behavior",
+                "id": "attack-and-guard-per-hook"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "behaviors": [],
+    "presets": [
+      {
+        "id": "preset_phantom_pursuit",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "影钩追击",
+        "species": "expedition-phantom:pet_yinglingdehuanshi",
+        "role": "pursuit",
+        "fields": {
+          "nature": "Jolly",
+          "evs": {
+            "hp": 4,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "expedition-phantom:skill_heianhunpo",
+            "expedition-phantom:skill_anyingzhuizong",
+            "expedition-phantom:skill_anyingcichang",
+            "expedition-phantom:skill_juewanglongzhao",
+            "expedition-phantom:skill_anyingzhimao"
+          ],
+          "ability": "expedition-phantom:mark_ability_yingchu",
+          "emblem": "expedition-phantom:mark_emblem_miying",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_phantom_volley",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "七星连击",
+        "species": "expedition-phantom:pet_yinglingdehuanshi",
+        "role": "volley",
+        "fields": {
+          "nature": "Timid",
+          "evs": {
+            "hp": 4,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "expedition-phantom:skill_gouhunlueduo",
+            "expedition-phantom:skill_shenanqixing",
+            "expedition-phantom:skill_xiezonghuyou",
+            "expedition-phantom:skill_enian",
+            "expedition-phantom:skill_shenying"
+          ],
+          "ability": "expedition-phantom:mark_ability_yingchu",
+          "emblem": "expedition-phantom:mark_emblem_miying",
+          "inheritedSkill": null
+        }
+      }
+    ]
+  }
+}

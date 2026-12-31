@@ -1,0 +1,51 @@
+{
+  "name": "@arcadia-eternity/shadow-phantom-community",
+  "version": "0.1.0",
+  "description": "影灵的幻视社区包",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25",
+    "arcadia": "^7.0.1"
+  },
+  "arcadia": {
+    "formatVersion": 1,
+    "projectId": "expedition-phantom",
+    "namespace": "expedition-phantom",
+    "content": "dist/content.json",
+    "sdkApi": 6,
+    "presentation": "dist/presentation.json",
+    "effectArtifact": "dist/arcadia-effects.json"
+  },
+  "arcadiaDisplayName": {
+    "defaultLocale": "zh-CN",
+    "names": {
+      "zh-CN": "影灵的幻视",
+      "en": "Shadow Phantom"
+    }
+  },
+  "dependencies": {
+    "@arcadia-eternity/data-pack-base": "^7.4.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arcadia-eternity/shadow-phantom-community-pack.git"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "assets/fight.swf",
+    "assets/icon-11906.png",
+    "assets/icon-11907.png",
+    "assets/icon-11908.png",
+    "assets/icon-11909.png",
+    "assets/portrait.png",
+    "dist/arcadia-effects.json",
+    "dist/content-groups.json",
+    "dist/content.json",
+    "dist/presentation.json",
+    "package.json",
+    "workshop-cover-thumb.png",
+    "workshop-cover.png"
+  ]
+}

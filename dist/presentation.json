@@ -1,0 +1,489 @@
+{
+  "version": 2,
+  "bindings": [
+    {
+      "id": "mark_ability_yingchu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_yingchu"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
+      "id": "mark_anyingzhuizong",
+      "target": {
+        "kind": "marks",
+        "id": "mark_anyingzhuizong"
+      },
+      "icon": "icon-11907"
+    },
+    {
+      "id": "mark_dark_guard",
+      "target": {
+        "kind": "marks",
+        "id": "mark_dark_guard"
+      },
+      "icon": "icon-11909"
+    },
+    {
+      "id": "mark_emblem_miying",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_miying"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
+    },
+    {
+      "id": "mark_jianlingyu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_jianlingyu"
+      },
+      "icon": "icon-11909"
+    },
+    {
+      "id": "mark_juewang",
+      "target": {
+        "kind": "marks",
+        "id": "mark_juewang"
+      },
+      "icon": "icon-11908"
+    },
+    {
+      "id": "mark_yinggou",
+      "target": {
+        "kind": "marks",
+        "id": "mark_yinggou"
+      },
+      "icon": "icon-11906"
+    },
+    {
+      "id": "pet_yinglingdehuanshi",
+      "target": {
+        "kind": "species",
+        "id": "pet_yinglingdehuanshi"
+      },
+      "icon": "portrait",
+      "portrait": "portrait",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "fight",
+        "fallback": "portrait"
+      }
+    },
+    {
+      "id": "skill_anyingbianta",
+      "target": {
+        "kind": "skills",
+        "id": "skill_anyingbianta"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_003"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_002"
+      }
+    },
+    {
+      "id": "skill_anyingcaijue",
+      "target": {
+        "kind": "skills",
+        "id": "skill_anyingcaijue"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_004"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_003"
+      }
+    },
+    {
+      "id": "skill_anyingcichang",
+      "target": {
+        "kind": "skills",
+        "id": "skill_anyingcichang"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_003"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_002"
+      }
+    },
+    {
+      "id": "skill_anyingqixi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_anyingqixi"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_2_002"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_001"
+      }
+    },
+    {
+      "id": "skill_anyingzhimao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_anyingzhimao"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:01_1_005"
+      }
+    },
+    {
+      "id": "skill_anyingzhuizong",
+      "target": {
+        "kind": "skills",
+        "id": "skill_anyingzhuizong"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_003"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_002"
+      }
+    },
+    {
+      "id": "skill_enian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_enian"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_004"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_003"
+      }
+    },
+    {
+      "id": "skill_gouhunlueduo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_gouhunlueduo"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_2_002"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_001"
+      }
+    },
+    {
+      "id": "skill_heianhunpo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_heianhunpo"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_003"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_002"
+      }
+    },
+    {
+      "id": "skill_jingxianghongmo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jingxianghongmo"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_004"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_003"
+      }
+    },
+    {
+      "id": "skill_juewanglongzhao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_juewanglongzhao"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_004"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_003"
+      }
+    },
+    {
+      "id": "skill_liuzhu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_liuzhu"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_002"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_001"
+      }
+    },
+    {
+      "id": "skill_shenanqixing",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenanqixing"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_2_002"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_2_001"
+      }
+    },
+    {
+      "id": "skill_shenjingshuaijie",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenjingshuaijie"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_003"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_002"
+      }
+    },
+    {
+      "id": "skill_shenying",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenying"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_002"
+      }
+    },
+    {
+      "id": "skill_xiezonghuyou",
+      "target": {
+        "kind": "skills",
+        "id": "skill_xiezonghuyou"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_3_002"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_3_001"
+      }
+    },
+    {
+      "id": "skill_yunluo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yunluo"
+      },
+      "vfx": {
+        "namespace": "base",
+        "id": "skillVfx:13_1_004"
+      },
+      "sfx": {
+        "namespace": "base",
+        "id": "skillSound:03_1_003"
+      }
+    }
+  ],
+  "defaultLocale": "zh-CN",
+  "resources": [
+    {
+      "id": "fight",
+      "kind": "file",
+      "source": "assets/fight.swf",
+      "mime": "application/x-shockwave-flash",
+      "bytes": 420163,
+      "sha256": "905cf559d188e6a0780cabe8f327f8f947167cb602f04b108b13dfd640c570a9"
+    },
+    {
+      "id": "icon-11906",
+      "kind": "file",
+      "source": "assets/icon-11906.png",
+      "mime": "image/png",
+      "bytes": 7524,
+      "sha256": "5dfd889888fa465f6e815117185c3530b1ede85278d5dbb7cba51375e8ec79ef"
+    },
+    {
+      "id": "icon-11907",
+      "kind": "file",
+      "source": "assets/icon-11907.png",
+      "mime": "image/png",
+      "bytes": 9986,
+      "sha256": "8fd97347f85d6e601ea05066ef534cd21c9e8b94bb7b9855ee23cabd224f2972"
+    },
+    {
+      "id": "icon-11908",
+      "kind": "file",
+      "source": "assets/icon-11908.png",
+      "mime": "image/png",
+      "bytes": 7729,
+      "sha256": "8ddf90e7ee9c3b5befc273ad55c6de962dda2de4f578a96175b1772adeb36efa"
+    },
+    {
+      "id": "icon-11909",
+      "kind": "file",
+      "source": "assets/icon-11909.png",
+      "mime": "image/png",
+      "bytes": 10755,
+      "sha256": "3bba3df97d306517aa9ba3936f04dc61b18d7bca7da710036a89ccce13cc46c0"
+    },
+    {
+      "id": "portrait",
+      "kind": "file",
+      "source": "assets/portrait.png",
+      "mime": "image/png",
+      "bytes": 351292,
+      "sha256": "72d9a565c63e1167109ac07cfba2796d975529ac096be26309ac610344a9c3f9"
+    }
+  ],
+  "locales": {
+    "zh-CN": {
+      "mark": {
+        "mark_ability_yingchu": {
+          "name": "影触",
+          "description": "免疫异常状态。被对方技能命中时生成一枚影钩，最多16枚。"
+        },
+        "mark_emblem_miying": {
+          "name": "密影",
+          "description": "出场时使本方获得极暗领域。"
+        },
+        "mark_yinggou": {
+          "name": "影钩",
+          "description": "每枚影钩使攻击附加10点伤害，受到的攻击伤害减少10点，最多16枚。换下后保留。"
+        },
+        "mark_anyingzhuizong": {
+          "name": "暗影追踪",
+          "description": "对手下一只出战精灵每层受到50点固定伤害。对暗影系微弱的属性无效。"
+        },
+        "mark_juewang": {
+          "name": "绝望",
+          "description": "获得的能力强化变为能力弱化，无法恢复体力。"
+        },
+        "mark_jianlingyu": {
+          "name": "极暗领域",
+          "description": "体力低于一半时，闪避率与双防值上升15%。换场时由换入精灵继承。"
+        },
+        "mark_dark_guard": {
+          "name": "极暗守护",
+          "description": "极暗领域生效期间，双防值上升15%。"
+        }
+      },
+      "skill": {
+        "skill_anyingbianta": {
+          "name": "暗影鞭挞",
+          "description": "20%使对方物防弱化1级"
+        },
+        "skill_anyingqixi": {
+          "name": "暗影气息",
+          "description": "30%使对方<mark>mark_kongju</mark>，若<mark>mark_kongju</mark>成功额外生成1枚<mark>expedition-phantom:mark_yinggou</mark>"
+        },
+        "skill_liuzhu": {
+          "name": "流注",
+          "description": "注入暗影的魂流，提升1级物攻"
+        },
+        "skill_gouhunlueduo": {
+          "name": "勾魂掠夺",
+          "description": "随机生成3-5枚<mark>expedition-phantom:mark_yinggou</mark>"
+        },
+        "skill_yunluo": {
+          "name": "陨落",
+          "description": "自身<mark>expedition-phantom:mark_yinggou</mark>低于7枚时，附加对方体重的伤害，每造成100点伤害在回合末生成1枚<mark>expedition-phantom:mark_yinggou</mark>"
+        },
+        "skill_jingxianghongmo": {
+          "name": "镜像虹膜",
+          "description": "必中，消耗4枚<mark>expedition-phantom:mark_yinggou</mark>，每消耗1枚<mark>expedition-phantom:mark_yinggou</mark>，夺取对方随机1项能力强化状态的对称强化状态"
+        },
+        "skill_anyingzhuizong": {
+          "name": "暗影追踪",
+          "description": "按当前<mark>expedition-phantom:mark_yinggou</mark>数量获得等层的<mark>expedition-phantom:mark_anyingzhuizong</mark>。对手下一只出战精灵每层受到50点固定伤害，对暗影系微弱的属性无效"
+        },
+        "skill_xiezonghuyou": {
+          "name": "邪宗护佑",
+          "description": "必中，消耗自身当前的<mark>expedition-phantom:mark_yinggou</mark>，最多5枚，使对方相同数量回合内陷入<mark>expedition-phantom:mark_juewang</mark>状态"
+        },
+        "skill_enian": {
+          "name": "恶念",
+          "description": "必中，消耗自身当前1/2体力，最多500点，使对方全能力各弱化1级，每扣除100点体力则生成1枚<mark>expedition-phantom:mark_yinggou</mark>"
+        },
+        "skill_heianhunpo": {
+          "name": "黑暗魂魄",
+          "description": "生成2枚<mark>expedition-phantom:mark_yinggou</mark>，双方每阵亡1只精灵，则额外生成1枚<mark>expedition-phantom:mark_yinggou</mark>，每次最多生成8枚"
+        },
+        "skill_anyingcichang": {
+          "name": "暗影磁场",
+          "description": "先制+1，每消耗1枚<mark>expedition-phantom:mark_yinggou</mark>有10%几率使对方<mark>mark_lijie</mark>1回合，最多消耗10根"
+        },
+        "skill_anyingcaijue": {
+          "name": "暗影裁决",
+          "description": "若本招造成的伤害超过240点则使自身物攻双防+1"
+        },
+        "skill_anyingzhimao": {
+          "name": "暗影之矛",
+          "description": "必中，附加自身损失体力1/2的固伤，总伤害上限603点。每枚<mark>expedition-phantom:mark_yinggou</mark>恢复实际伤害5%的体力"
+        },
+        "skill_shenanqixing": {
+          "name": "深谙七星",
+          "description": "每消耗1枚<mark>expedition-phantom:mark_yinggou</mark>连击1次，最多连击7次"
+        },
+        "skill_juewanglongzhao": {
+          "name": "绝望笼罩",
+          "description": "清除对方能力强化状态，并使对方陷入<mark>expedition-phantom:mark_juewang</mark>状态，持续4回合"
+        },
+        "skill_shenjingshuaijie": {
+          "name": "神经衰竭",
+          "description": "自身每有2枚<mark>expedition-phantom:mark_yinggou</mark>随机弱化对方1级能力状态，每弱化1级能力后消耗1枚<mark>expedition-phantom:mark_yinggou</mark>"
+        },
+        "skill_shenying": {
+          "name": "神影",
+          "description": "必中，造成的伤害不低于200点"
+        }
+      },
+      "species": {
+        "pet_yinglingdehuanshi": {
+          "name": "影灵的幻视",
+          "description": "不具有影灵兽的全部能力，但与影灵兽共享灵魂的诡异存在。自称“引路者”的它，究竟将我们引向何处呢……？"
+        }
+      }
+    }
+  }
+}

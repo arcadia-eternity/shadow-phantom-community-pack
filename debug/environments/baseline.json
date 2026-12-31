@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "id": "baseline",
+  "name": "基础包 7.4.4",
+  "packages": {
+    "@arcadia-eternity/data-pack-base": "7.4.4"
+  },
+  "sources": [],
+  "rules": {
+    "schemaVersion": 1
+  },
+  "requires": {}
+}

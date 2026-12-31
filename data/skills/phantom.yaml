@@ -1,0 +1,222 @@
+- id: skill_anyingbianta
+  category: Physical
+  element: Shadow
+  power: 60
+  rage: 5
+  accuracy: 95
+  effect:
+    - effect_skill_reduce_opponent_def_1_stage_20_percent
+- id: skill_anyingqixi
+  category: Special
+  element: Shadow
+  power: 60
+  rage: 10
+  accuracy: 95
+  behaviors:
+    - useId: hook-on-fear
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: hook-on-fear
+- id: skill_liuzhu
+  category: Status
+  element: Shadow
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_atk_1_stage
+- id: skill_gouhunlueduo
+  category: Special
+  element: Shadow
+  power: 70
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: gain-3-to-5-hooks
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: gain-3-to-5-hooks
+- id: skill_yunluo
+  category: Physical
+  element: Shadow
+  power: 70
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: weight-bonus-hooks-per-100
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: weight-bonus-hooks-per-100
+- id: skill_jingxianghongmo
+  sureHit: true
+  category: Status
+  element: Shadow
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: opponent
+  behaviors:
+    - useId: steal-mirrored-boosts-per-hook
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: steal-mirrored-boosts-per-hook
+- id: skill_anyingzhuizong
+  category: Physical
+  element: Shadow
+  power: 75
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: trap-next-entry-per-hook
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: trap-next-entry-per-hook
+- id: skill_xiezonghuyou
+  sureHit: true
+  category: Status
+  element: Shadow
+  power: 0
+  rage: 35
+  accuracy: 100
+  target: opponent
+  behaviors:
+    - useId: despair-per-hook
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: despair-per-hook
+- id: skill_enian
+  sureHit: true
+  category: Status
+  element: Shadow
+  power: 0
+  rage: 25
+  accuracy: 100
+  target: opponent
+  behaviors:
+    - useId: pay-half-lower-all
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: pay-half-lower-all
+- id: skill_heianhunpo
+  category: Physical
+  element: Shadow
+  power: 80
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: gain-hooks-per-knockout
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: gain-hooks-per-knockout
+- id: skill_anyingcichang
+  category: Physical
+  element: Shadow
+  power: 100
+  rage: 35
+  accuracy: 95
+  priority: 1
+  behaviors:
+    - useId: exhaust-per-hook
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: exhaust-per-hook
+- id: skill_anyingcaijue
+  category: Physical
+  element: Shadow
+  power: 120
+  rage: 35
+  accuracy: 95
+  behaviors:
+    - useId: boost-if-over-240
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: boost-if-over-240
+- id: skill_anyingzhimao
+  category: Climax
+  element: Shadow
+  power: 175
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: lost-hp-bonus-hook-drain
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: lost-hp-bonus-hook-drain
+- id: skill_shenanqixing
+  category: Special
+  element: Shadow
+  power: 30
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: strike-per-hook
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: strike-per-hook
+- id: skill_juewanglongzhao
+  category: Physical
+  element: Shadow
+  power: 120
+  rage: 35
+  accuracy: 95
+  behaviors:
+    - useId: clear-boosts-and-inflict-despair
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: clear-boosts-and-inflict-despair
+- id: skill_shenjingshuaijie
+  category: Status
+  element: Shadow
+  power: 0
+  rage: 30
+  accuracy: 100
+  target: opponent
+  behaviors:
+    - useId: weaken-per-hook-pair
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: weaken-per-hook-pair
+- id: skill_shenying
+  category: Climax
+  element: Shadow
+  power: 200
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: minimum-200-direct-damage
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: minimum-200-direct-damage

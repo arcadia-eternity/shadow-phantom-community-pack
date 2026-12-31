@@ -1,0 +1,213 @@
+- id: pet_yinglingdehuanshi
+  target:
+    kind: species
+    id: pet_yinglingdehuanshi
+  icon: portrait
+  portrait: portrait
+  battle:
+    renderer: seer2-swf
+    source: fight
+    fallback: portrait
+- id: mark_ability_yingchu
+  target:
+    kind: marks
+    id: mark_ability_yingchu
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_miying
+  target:
+    kind: marks
+    id: mark_emblem_miying
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_yinggou
+  target:
+    kind: marks
+    id: mark_yinggou
+  icon: icon-11906
+- id: mark_anyingzhuizong
+  target:
+    kind: marks
+    id: mark_anyingzhuizong
+  icon: icon-11907
+- id: mark_juewang
+  target:
+    kind: marks
+    id: mark_juewang
+  icon: icon-11908
+- id: mark_jianlingyu
+  target:
+    kind: marks
+    id: mark_jianlingyu
+  icon: icon-11909
+- id: skill_anyingbianta
+  target:
+    kind: skills
+    id: skill_anyingbianta
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_003
+  sfx:
+    namespace: base
+    id: skillSound:03_1_002
+- id: skill_anyingqixi
+  target:
+    kind: skills
+    id: skill_anyingqixi
+  vfx:
+    namespace: base
+    id: skillVfx:13_2_002
+  sfx:
+    namespace: base
+    id: skillSound:03_2_001
+- id: skill_liuzhu
+  target:
+    kind: skills
+    id: skill_liuzhu
+  vfx:
+    namespace: base
+    id: skillVfx:13_3_002
+  sfx:
+    namespace: base
+    id: skillSound:03_3_001
+- id: skill_gouhunlueduo
+  target:
+    kind: skills
+    id: skill_gouhunlueduo
+  vfx:
+    namespace: base
+    id: skillVfx:13_2_002
+  sfx:
+    namespace: base
+    id: skillSound:03_2_001
+- id: skill_yunluo
+  target:
+    kind: skills
+    id: skill_yunluo
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_004
+  sfx:
+    namespace: base
+    id: skillSound:03_1_003
+- id: skill_jingxianghongmo
+  target:
+    kind: skills
+    id: skill_jingxianghongmo
+  vfx:
+    namespace: base
+    id: skillVfx:13_3_004
+  sfx:
+    namespace: base
+    id: skillSound:03_3_003
+- id: skill_anyingzhuizong
+  target:
+    kind: skills
+    id: skill_anyingzhuizong
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_003
+  sfx:
+    namespace: base
+    id: skillSound:03_1_002
+- id: skill_xiezonghuyou
+  target:
+    kind: skills
+    id: skill_xiezonghuyou
+  vfx:
+    namespace: base
+    id: skillVfx:13_3_002
+  sfx:
+    namespace: base
+    id: skillSound:03_3_001
+- id: skill_enian
+  target:
+    kind: skills
+    id: skill_enian
+  vfx:
+    namespace: base
+    id: skillVfx:13_3_004
+  sfx:
+    namespace: base
+    id: skillSound:03_3_003
+- id: skill_heianhunpo
+  target:
+    kind: skills
+    id: skill_heianhunpo
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_003
+  sfx:
+    namespace: base
+    id: skillSound:03_1_002
+- id: skill_anyingcichang
+  target:
+    kind: skills
+    id: skill_anyingcichang
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_003
+  sfx:
+    namespace: base
+    id: skillSound:03_1_002
+- id: skill_anyingcaijue
+  target:
+    kind: skills
+    id: skill_anyingcaijue
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_004
+  sfx:
+    namespace: base
+    id: skillSound:03_1_003
+- id: skill_anyingzhimao
+  target:
+    kind: skills
+    id: skill_anyingzhimao
+  vfx:
+    namespace: base
+    id: skillVfx:01_1_005
+- id: skill_shenanqixing
+  target:
+    kind: skills
+    id: skill_shenanqixing
+  vfx:
+    namespace: base
+    id: skillVfx:13_2_002
+  sfx:
+    namespace: base
+    id: skillSound:03_2_001
+- id: skill_juewanglongzhao
+  target:
+    kind: skills
+    id: skill_juewanglongzhao
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_004
+  sfx:
+    namespace: base
+    id: skillSound:03_1_003
+- id: skill_shenjingshuaijie
+  target:
+    kind: skills
+    id: skill_shenjingshuaijie
+  vfx:
+    namespace: base
+    id: skillVfx:13_3_003
+  sfx:
+    namespace: base
+    id: skillSound:03_3_002
+- id: skill_shenying
+  target:
+    kind: skills
+    id: skill_shenying
+  vfx:
+    namespace: base
+    id: skillVfx:13_1_002
+- id: mark_dark_guard
+  target:
+    kind: marks
+    id: mark_dark_guard
+  icon: icon-11909

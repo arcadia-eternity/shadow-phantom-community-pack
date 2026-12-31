@@ -1,0 +1,106 @@
+- id: mark_ability_yingchu
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+    - ability
+  effect:
+    - effect_mark_immune_status
+    - effect_mark_immune_exceptional
+  behaviors:
+    - useId: gain-hook-when-hit
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: gain-hook-when-hit
+- id: mark_emblem_miying
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+    - emblem
+  effect: []
+  behaviors:
+    - useId: grant-darkness-on-entry
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: grant-darkness-on-entry
+- id: mark_yinggou
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 16
+    stackStrategy: stack
+    keepOnSwitchOut: true
+  tags: []
+  effect: []
+  behaviors:
+    - useId: attack-and-guard-per-hook
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: attack-and-guard-per-hook
+- id: mark_anyingzhuizong
+  config:
+    persistent: true
+    maxStacks: 16
+    stackable: true
+    stackStrategy: replace
+    keepOnSwitchOut: true
+  tags: []
+  effect: []
+  behaviors:
+    - useId: deal-50-per-hook-on-entry
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: deal-50-per-hook-on-entry
+- id: mark_juewang
+  config:
+    persistent: false
+    duration: 4
+    stackable: true
+    stackStrategy: refresh
+  tags: []
+  effect: []
+  behaviors:
+    - useId: invert-boosts-and-prevent-healing
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: invert-boosts-and-prevent-healing
+- id: mark_jianlingyu
+  config:
+    persistent: true
+    transferOnSwitch: true
+    stackable: true
+    stackStrategy: refresh
+  tags: []
+  effect: []
+  behaviors:
+    - useId: boost-evasion-defenses-below-half
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: boost-evasion-defenses-below-half
+- id: mark_dark_guard
+  config:
+    persistent: true
+  tags: []
+  effect: []
+  behaviors:
+    - useId: raise-defenses-15-percent
+      definitionId:
+        $ref:
+          projectId: expedition-phantom
+          kind: behavior
+          id: raise-defenses-15-percent

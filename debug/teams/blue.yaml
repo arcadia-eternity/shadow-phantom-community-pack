@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: blue
+name: 影钩追击
+team:
+  - name: 影灵的幻视
+    species: expedition-phantom:pet_yinglingdehuanshi
+    level: 100
+    ivs:
+      hp: 31
+      atk: 31
+      def: 31
+      spa: 31
+      spd: 31
+      spe: 31
+    nature: Jolly
+    evs:
+      hp: 4
+      atk: 252
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 252
+    skills:
+      - expedition-phantom:skill_heianhunpo
+      - expedition-phantom:skill_anyingzhuizong
+      - expedition-phantom:skill_anyingcichang
+      - expedition-phantom:skill_juewanglongzhao
+      - expedition-phantom:skill_anyingzhimao
+    ability: expedition-phantom:mark_ability_yingchu
+    emblem: expedition-phantom:mark_emblem_miying

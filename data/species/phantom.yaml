@@ -1,0 +1,147 @@
+- id: pet_yinglingdehuanshi
+  num: 2561
+  element: Shadow
+  baseStats:
+    hp: 200
+    atk: 160
+    def: 180
+    spa: 165
+    spd: 180
+    spe: 160
+  heightRange:
+    - 123
+    - 128
+  weightRange:
+    - 53
+    - 58
+  genderRatio: null
+  ability:
+    - $ref:
+        projectId: expedition-phantom
+        kind: mark
+        id: mark_ability_yingchu
+  emblem:
+    - $ref:
+        projectId: expedition-phantom
+        kind: mark
+        id: mark_emblem_miying
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_anyingbianta
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_anyingqixi
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_liuzhu
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_gouhunlueduo
+      level: 15
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_yunluo
+      level: 20
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_jingxianghongmo
+      level: 25
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_anyingzhuizong
+      level: 30
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_xiezonghuyou
+      level: 35
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_enian
+      level: 40
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_heianhunpo
+      level: 45
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_anyingcichang
+      level: 50
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_anyingcaijue
+      level: 55
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_anyingzhimao
+      level: 60
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_shenanqixing
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_juewanglongzhao
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_shenjingshuaijie
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: expedition-phantom
+          kind: skill
+          id: skill_shenying
+      level: 60
+      hidden: true

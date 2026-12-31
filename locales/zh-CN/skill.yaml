@@ -1,0 +1,51 @@
+skill_anyingbianta:
+  name: 暗影鞭挞
+  description: 20%使对方物防弱化1级
+skill_anyingqixi:
+  name: 暗影气息
+  description: 30%使对方<mark>mark_kongju</mark>，若<mark>mark_kongju</mark>成功额外生成1枚<mark>expedition-phantom:mark_yinggou</mark>
+skill_liuzhu:
+  name: 流注
+  description: 注入暗影的魂流，提升1级物攻
+skill_gouhunlueduo:
+  name: 勾魂掠夺
+  description: 随机生成3-5枚<mark>expedition-phantom:mark_yinggou</mark>
+skill_yunluo:
+  name: 陨落
+  description: 自身<mark>expedition-phantom:mark_yinggou</mark>低于7枚时，附加对方体重的伤害，每造成100点伤害在回合末生成1枚<mark>expedition-phantom:mark_yinggou</mark>
+skill_jingxianghongmo:
+  name: 镜像虹膜
+  description: 必中，消耗4枚<mark>expedition-phantom:mark_yinggou</mark>，每消耗1枚<mark>expedition-phantom:mark_yinggou</mark>，夺取对方随机1项能力强化状态的对称强化状态
+skill_anyingzhuizong:
+  name: 暗影追踪
+  description: 按当前<mark>expedition-phantom:mark_yinggou</mark>数量获得等层的<mark>expedition-phantom:mark_anyingzhuizong</mark>。对手下一只出战精灵每层受到50点固定伤害，对暗影系微弱的属性无效
+skill_xiezonghuyou:
+  name: 邪宗护佑
+  description: 必中，消耗自身当前的<mark>expedition-phantom:mark_yinggou</mark>，最多5枚，使对方相同数量回合内陷入<mark>expedition-phantom:mark_juewang</mark>状态
+skill_enian:
+  name: 恶念
+  description: 必中，消耗自身当前1/2体力，最多500点，使对方全能力各弱化1级，每扣除100点体力则生成1枚<mark>expedition-phantom:mark_yinggou</mark>
+skill_heianhunpo:
+  name: 黑暗魂魄
+  description: 生成2枚<mark>expedition-phantom:mark_yinggou</mark>，双方每阵亡1只精灵，则额外生成1枚<mark>expedition-phantom:mark_yinggou</mark>，每次最多生成8枚
+skill_anyingcichang:
+  name: 暗影磁场
+  description: 先制+1，每消耗1枚<mark>expedition-phantom:mark_yinggou</mark>有10%几率使对方<mark>mark_lijie</mark>1回合，最多消耗10根
+skill_anyingcaijue:
+  name: 暗影裁决
+  description: 若本招造成的伤害超过240点则使自身物攻双防+1
+skill_anyingzhimao:
+  name: 暗影之矛
+  description: 必中，附加自身损失体力1/2的固伤，总伤害上限603点。每枚<mark>expedition-phantom:mark_yinggou</mark>恢复实际伤害5%的体力
+skill_shenanqixing:
+  name: 深谙七星
+  description: 每消耗1枚<mark>expedition-phantom:mark_yinggou</mark>连击1次，最多连击7次
+skill_juewanglongzhao:
+  name: 绝望笼罩
+  description: 清除对方能力强化状态，并使对方陷入<mark>expedition-phantom:mark_juewang</mark>状态，持续4回合
+skill_shenjingshuaijie:
+  name: 神经衰竭
+  description: 自身每有2枚<mark>expedition-phantom:mark_yinggou</mark>随机弱化对方1级能力状态，每弱化1级能力后消耗1枚<mark>expedition-phantom:mark_yinggou</mark>
+skill_shenying:
+  name: 神影
+  description: 必中，造成的伤害不低于200点

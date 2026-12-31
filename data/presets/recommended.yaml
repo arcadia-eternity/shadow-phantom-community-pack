@@ -1,0 +1,48 @@
+- id: preset_phantom_pursuit
+  format: arcadia.pet-preset
+  version: 1
+  name: 影钩追击
+  species: expedition-phantom:pet_yinglingdehuanshi
+  role: pursuit
+  fields:
+    nature: Jolly
+    evs:
+      hp: 4
+      atk: 252
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 252
+    skills:
+      - expedition-phantom:skill_heianhunpo
+      - expedition-phantom:skill_anyingzhuizong
+      - expedition-phantom:skill_anyingcichang
+      - expedition-phantom:skill_juewanglongzhao
+      - expedition-phantom:skill_anyingzhimao
+    ability: expedition-phantom:mark_ability_yingchu
+    emblem: expedition-phantom:mark_emblem_miying
+    inheritedSkill: null
+- id: preset_phantom_volley
+  format: arcadia.pet-preset
+  version: 1
+  name: 七星连击
+  species: expedition-phantom:pet_yinglingdehuanshi
+  role: volley
+  fields:
+    nature: Timid
+    evs:
+      hp: 4
+      atk: 0
+      def: 0
+      spa: 252
+      spd: 0
+      spe: 252
+    skills:
+      - expedition-phantom:skill_gouhunlueduo
+      - expedition-phantom:skill_shenanqixing
+      - expedition-phantom:skill_xiezonghuyou
+      - expedition-phantom:skill_enian
+      - expedition-phantom:skill_shenying
+    ability: expedition-phantom:mark_ability_yingchu
+    emblem: expedition-phantom:mark_emblem_miying
+    inheritedSkill: null

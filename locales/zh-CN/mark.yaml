@@ -1,0 +1,21 @@
+mark_ability_yingchu:
+  name: 影触
+  description: 免疫异常状态。被对方技能命中时生成一枚影钩，最多16枚。
+mark_emblem_miying:
+  name: 密影
+  description: 出场时使本方获得极暗领域。
+mark_yinggou:
+  name: 影钩
+  description: 每枚影钩使攻击附加10点伤害，受到的攻击伤害减少10点，最多16枚。换下后保留。
+mark_anyingzhuizong:
+  name: 暗影追踪
+  description: 对手下一只出战精灵每层受到50点固定伤害。对暗影系微弱的属性无效。
+mark_juewang:
+  name: 绝望
+  description: 获得的能力强化变为能力弱化，无法恢复体力。
+mark_jianlingyu:
+  name: 极暗领域
+  description: 体力低于一半时，闪避率与双防值上升15%。换场时由换入精灵继承。
+mark_dark_guard:
+  name: 极暗守护
+  description: 极暗领域生效期间，双防值上升15%。

@@ -21,9 +21,9 @@
     "verify:release": "node .github/scripts/verify-release.mjs"
   },
   "devDependencies": {
-    "@arcadia-eternity/battle": "7.9.0",
-    "@arcadia-eternity/const": "7.9.0",
-    "@arcadia-eternity/content-sdk": "7.9.0",
+    "@arcadia-eternity/battle": "7.10.0",
+    "@arcadia-eternity/const": "7.10.0",
+    "@arcadia-eternity/content-sdk": "7.10.0",
     "@types/node": "26.6.6",
     "typescript": "6.0.3",
     "yaml": "2.9.1"

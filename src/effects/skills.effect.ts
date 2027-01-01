@@ -15,6 +15,11 @@ import {
 } from '@arcadia-eternity/content-sdk'
 import { stats, active, gain, spend, hooks, prototype } from './hooks'
 
+// Thresholds count damage after mitigation, including overkill. Drains still use HP loss.
+function skillDamage(ctx: Frame<T.SkillUseEnd>) {
+  return ctx.parent.damageSummary?.hits.reduce((sum, hit) => sum + hit.dealtDamage, 0) ?? 0
+}
+
 // Requery after each operation. A sandboxed pet.marks array can still represent the pre-hit membership.
 function boosts(ctx: Frame) {
   return ctx
@@ -109,7 +114,7 @@ export class Fall {
     if (conditions.selfUsesSkill(ctx))
       ctx.ops.setEffectState(
         pending,
-        ctx.getEffectState(pending) + Math.floor((ctx.parent.damageSummary?.totalHpLoss ?? 0) / 100),
+        ctx.getEffectState(pending) + Math.floor(skillDamage(ctx) / 100),
       )
   }
   static settle(ctx: Frame<T.TurnEnd>, c: Content) {
@@ -262,7 +267,7 @@ export class Verdict {
       operations: ['changeStatStage'],
       when: conditions.selfUsesSkill,
       apply(ctx) {
-        if ((ctx.parent.damageSummary?.totalHpLoss ?? 0) > 240)
+        if (skillDamage(ctx) > 240)
           for (const stat of ['atk', 'def', 'spd'] as const) ops.changeStatStage(stat, 1)(ctx, [ctx.parent.pet])
       },
     })

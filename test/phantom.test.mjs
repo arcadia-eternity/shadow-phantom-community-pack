@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises'
 import { prepareSandboxContent } from '@arcadia-eternity/battle/sandbox/effects'
 import { resolveEnvironmentMechanics, resolveEnvironmentBattleOptions } from '@arcadia-eternity/const'
 import assert from 'node:assert/strict'
-import { SkillPhase, TurnContext, UseSkillContext } from '@arcadia-eternity/battle/engine'
+import { SkillPhase, SwitchPetContext, SwitchPetPhase, TurnContext, UseSkillContext } from '@arcadia-eternity/battle/engine'
 import { after, before, test } from 'node:test'
 import {
   cancelled,
@@ -208,7 +208,7 @@ test('绝望笼罩无强化也施加四回合绝望，下一次强化反转', as
   await turn()
   assert.ok(!mark(y, 'juewang'))
 })
-test('陨落只在不足七钩时附加体重，每满100点实际伤害在回合末加一钩', async t => {
+test('陨落只在不足七钩时附加体重，每满100点结算伤害在回合末加一钩', async t => {
   const { x, y, turn, battle } = await arena(t, ['yunluo'], 6)
   let atEnd
   const apply = battle.applyEffects.bind(battle)
@@ -346,7 +346,7 @@ test('暗影磁场先制抢在高速敌方前，十钩必定力竭，拦下一�
   await turn(null, 'skill_qili')
   assert.equal(stage(y, 'atk_up'), 1)
 })
-test('暗影裁决按实际伤害严格超过240才强化物攻与双防', async t => {
+test('暗影裁决按结算伤害严格超过240才强化物攻与双防', async t => {
   const { x, y, turn } = await arena(t, ['anyingcaijue'])
   y.attributeSystem.updateBaseValue('def', 10000)
   const [low] = await turn('anyingcaijue')
@@ -509,3 +509,40 @@ for (const move of data.skills) {
     if (move.id === 'skill_liuzhu') assert.equal(stage(caster, 'atk_up'), 1)
   })
 }
+
+test('暗影裁决首次出招击倒残血对手时按结算伤害强化', async t => {
+  const { x, y, a, battle } = await arena(t, ['anyingcaijue'], 6, { bench: true })
+  y.currentHp = 100
+  y.attributeSystem.updateBaseValue('def', 10)
+  a.currentRage = 100
+  const move = x.skills.find(s => s.baseId === skill('anyingcaijue'))
+  const use = new UseSkillContext(new TurnContext(battle), a, x, move.target, move)
+  assert.ok(battle.phaseManager.run(new SkillPhase(use)).success)
+  assert.ok(use.damageSummary.hits[0].dealtDamage > 240)
+  assert.equal(loss(use), 100)
+  for (const key of ['atk', 'def', 'spd']) assert.equal(stage(x, key + '_up'), 1)
+})
+
+test('影灵留在后排时，对手换宠仍结算追踪且只结算一次', async t => {
+  const { x, b, turn } = await arena(t, ['anyingzhuizong'], 4, { bench: true })
+  await turn('anyingzhuizong')
+  await turn('switch')
+  await turn(null, 'switch')
+  assert.equal(b.activePet.currentHp, 9800)
+  assert.ok(!mark(x, 'anyingzhuizong'))
+})
+
+test('暗影追踪直接击倒对手后，对方补位受到固伤', async t => {
+  const { x, y, a, b, battle } = await arena(t, ['anyingzhuizong'], 4, { bench: true })
+  y.currentHp = 1
+  a.currentRage = 100
+  const move = x.skills.find(s => s.baseId === skill('anyingzhuizong'))
+  const use = new UseSkillContext(new TurnContext(battle), a, x, move.target, move)
+  assert.ok(battle.phaseManager.run(new SkillPhase(use)).success)
+  assert.ok(!y.isAlive)
+  assert.equal(mark(x, 'anyingzhuizong')?.stack, 4)
+  const change = new SwitchPetContext(battle, b, b.team[1], y)
+  assert.ok(battle.phaseManager.run(new SwitchPetPhase(change)).success)
+  assert.equal(b.activePet.currentHp, 9800)
+  assert.ok(!mark(x, 'anyingzhuizong'))
+})
